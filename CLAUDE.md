@@ -4,7 +4,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Electrical Calculator ("ecalc"): a small Qt Widgets desktop app (GPL) for parallel resistance, Ohm's law, power and voltage divider calculations. Single window, no tests, no lint config, not a git repository.
+Electrical Calculator ("ecalc"): a small Qt Widgets desktop app (GPL) for parallel resistance, Ohm's law, power and voltage divider calculations. Single window, no tests, no lint config.
+
+## Repository
+
+Git repository hosted on GitHub at https://github.com/syzygy702/ecalc (remote `origin`, default branch `main`). Use the `gh` CLI for GitHub operations. `.gitignore` excludes Qt Creator and QML build/user files.
 
 ## Build
 

@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/resistor.png</file>
+        <file>images/replus.png</file>
+    </qresource>
+</RCC>
